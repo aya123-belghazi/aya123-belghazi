@@ -1,16 +1,26 @@
-# 👋 Salut, je suis Aya Belghazi
+<div align="center">
 
-### 🚀 Développeuse Full Stack · React.js & Laravel · Tanger 🇲🇦
+# Aya Belghazi
 
-Diplômée en développement Full Stack de l'**OFPPT ISTA NTIC (ISMONTIC) de Tanger**, je conçois des applications web complètes et responsives, de la maquette Figma à la gestion des rôles et des données.
+### Développeuse Full Stack · React.js & Laravel
+
+Tanger, Maroc · Disponible immédiatement
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ayabelghazi-dev.vercel.app/)
 [![CV](https://img.shields.io/badge/Mon_CV-2563A8?style=for-the-badge&logo=readthedocs&logoColor=white)](./CV-Aya-BELGHAZI.pdf)
 [![LinkedIn](https://img.shields.io/badge/linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aya-belghazi-741133361/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayabelghazi263@gmail.com)
 
-- 💼 À la recherche d'un **stage ou d'un premier emploi**, disponible immédiatement
-- 🌱 J'approfondis mes connaissances en **DevOps** et en **gestion de projet Agile**
+</div>
+
+---
+
+## 👩‍💻 À propos
+
+Diplômée en développement Full Stack de l'**OFPPT ISTA NTIC (ISMONTIC) de Tanger**, je conçois des applications web complètes et responsives, de la maquette Figma à la gestion des rôles et des données.
+
+- 💼 À la recherche d'un **stage ou d'un premier emploi**
+- 🌱 J'approfondis le **DevOps** et la **gestion de projet Agile**
 - 👯 Ouverte à la collaboration sur des projets **Open Source**
 
 ---
@@ -18,6 +28,7 @@ Diplômée en développement Full Stack de l'**OFPPT ISTA NTIC (ISMONTIC) de Tan
 ## 💼 Expérience
 
 **Stagiaire développeuse Full Stack · Crafters, Tanger** (27 avril – 27 mai 2026, à distance)
+
 RentFlow Pro, SaaS de location de voitures (projet en équipe) :
 - Gestion des rôles et des permissions avec Spatie
 - Contract Builder avec génération de PDF et envoi par e-mail
