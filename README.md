@@ -20,7 +20,6 @@ Tanger, Maroc · Disponible immédiatement
 Diplômée en développement Full Stack de l'**OFPPT ISTA NTIC (ISMONTIC) de Tanger**, je conçois des applications web complètes et responsives, de la maquette Figma à la gestion des rôles et des données.
 
 - 💼 À la recherche d'un **stage ou d'un premier emploi**
-- 🌱 J'approfondis le **DevOps** et la **gestion de projet Agile**
 - 👯 Ouverte à la collaboration sur des projets **Open Source**
 
 ---
